@@ -25,7 +25,7 @@
 
 **1.97h**
 
-First, i spent 1 hour planning the project, deciding specifics, and finding parts. the calculator runs on a raspberry pi pico, has a bunch of buttons (45 buttons may be a little too much, ill probably cut it down later), a 2.42in oled screen(which is waay too expensive), a 3.7v lipo battery and a tp4056 battery charging and protection module.
+First, i spent 1 hour planning the project, deciding specifics, and finding parts. the calculator runs on a raspberry pi pico, has a bunch of buttons (45 buttons may be a little too much, ill probably cut it down later), a 2.42in oled screen(which is waay too expensive), a 3.7v lipo battery and a tp4056 battery charging and protection module. 
 next, i spent another hour designing the schematic (surprised i finished so quick). this i logged via lapse.
 
 ![image](https://halflife.hackclub-assets.com/sessions/BtrHULQ2JY2ZY5iQTMNeZPloodOncI0v/9cba01909915a27ec61e9553a834848975a7ec3569cd46d49944fb8c499cdba1.png)
@@ -47,7 +47,7 @@ OLED Screen:
 
 made some small changed to the schematic(power flags, no connection flages, changed some connections, removed the battery connecter as ill just connect it directly to the tp4056), assigned footprints (took way too long to decide the pushbuttons, but i think i got a good size) and started designing the pcb. placing and arranging the components took some time and i just started with the routing. i had to make sure the size of the pcb was within 100mmx100mm (first week i had a bigger pcb, and the price shot up). also using only 40 buttons, not 45.
 
-![image](https://halflife.hackclub-assets.com/sessions/BtrHULQ2JY2ZY5iQTMNeZPloodOncI0v/72fa26eb6a58aa7346018367232c96948a0fd1864d4d106a1858d9350619f4f7.png)
+![image](https://halflife.hackclub-assets.com/sessions/BtrHULQ2JY2ZY5iQTMNeZPloodOncI0v/72fa26eb6a58aa7346018367232c96948a0fd1864d4d106a1858d9350619f4f7.png) 
 
 ![image](https://halflife.hackclub-assets.com/sessions/BtrHULQ2JY2ZY5iQTMNeZPloodOncI0v/1446839d81fecaae3058e13fc6211e386b44304d0ee9453050ac659af65197c3.png)
 
